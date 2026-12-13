@@ -1,0 +1,43 @@
+{
+  "platform": "samplegram",
+  "platform_name": "Samplegram",
+  "source": { "api": "GET /v1/posts/validate", "fetched_at": "2026-01-01" },
+  "constraints": {
+    "text": {
+      "max_length": 50,
+      "counting_mode": "chars",
+      "max_hashtags": 2,
+      "max_mentions": 2,
+      "photo_max_length": 0
+    },
+    "media": {
+      "supported_image_types": ["image/jpeg", "image/png", "image/gif", "image/webp"],
+      "max_image_size_bytes": 2000,
+      "supported_video_types": ["video/mp4"],
+      "max_video_size_bytes": 5000,
+      "min_video_duration_sec": 3,
+      "max_video_duration_sec": 60,
+      "max_video_fps": 30,
+      "supported_document_types": ["application/pdf"],
+      "max_document_size_bytes": 3000,
+      "max_document_pages": 2
+    },
+    "carousel": {
+      "supported": true,
+      "min_items": 2,
+      "max_items": 4,
+      "allow_video": true,
+      "images_only": false,
+      "photos_only": false
+    },
+    "scheduling": { "supported": true, "mode": "server_side" },
+    "supports_mixed_media": false,
+    "supports_platform_attachment_id": true
+  },
+  "local": {
+    "caption_fold_chars": 20,
+    "crop_aspect_ratio": 0.8,
+    "min_aspect_ratio": 0.8,
+    "max_aspect_ratio": 1.91
+  }
+}

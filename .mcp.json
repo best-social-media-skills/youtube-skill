@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "socialapi": {
+      "type": "http",
+      "url": "https://api.social-api.ai/mcp"
+    }
+  }
+}

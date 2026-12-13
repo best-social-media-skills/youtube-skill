@@ -1,0 +1,22 @@
+{
+  "title": "Spring collection, a first cut for review",
+  "text": "A first cut of the spring collection film. Please do not share the link yet.",
+  "visibility": "unlisted",
+  "publish_now": true,
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "YOUR_MEDIA_ID",
+      "type": "video"
+    }
+  ],
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID",
+      "platform_data": {
+        "made_for_kids": false,
+        "notify_subscribers": false
+      }
+    }
+  ]
+}

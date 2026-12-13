@@ -1,0 +1,136 @@
+{
+  "platform": "youtube",
+  "platform_name": "YouTube",
+  "source": {
+    "api": "GET /v1/posts/validate",
+    "fetched_at": "2026-12-13"
+  },
+  "constraints": {
+    "text": {
+      "max_length": 5000,
+      "counting_mode": "bytes",
+      "max_hashtags": 0,
+      "max_mentions": 0
+    },
+    "media": {
+      "supported_video_types": [
+        "video/mp4",
+        "video/quicktime",
+        "video/x-msvideo",
+        "video/webm"
+      ],
+      "max_video_size_bytes": 274877906944
+    },
+    "carousel": {
+      "supported": false,
+      "min_items": 0,
+      "max_items": 0,
+      "allow_video": false,
+      "images_only": false,
+      "photos_only": false
+    },
+    "scheduling": {
+      "supported": true,
+      "mode": "native"
+    },
+    "supports_platform_attachment_id": false,
+    "supports_mixed_media": false
+  },
+  "local": {
+    "crop_aspect_ratio": 1.7778,
+    "formats": {
+      "video": {
+        "media": {
+          "kind": "video",
+          "min": 1,
+          "max": 1
+        }
+      }
+    },
+    "fields": {
+      "text": {
+        "required": true
+      },
+      "title": [
+        {
+          "type": "string",
+          "max_length": 100,
+          "counting_mode": "chars"
+        },
+        {
+          "when": {
+            "platform_data.title": null
+          },
+          "required": true
+        }
+      ],
+      "visibility": {
+        "values": [
+          "public",
+          "unlisted",
+          "private"
+        ]
+      },
+      "first_comment": {
+        "type": "string"
+      },
+      "platform_data.title": {
+        "type": "string",
+        "max_length": 100,
+        "counting_mode": "chars"
+      },
+      "platform_data.category_id": {
+        "type": "string"
+      },
+      "platform_data.tags": {
+        "type": [
+          "string",
+          "array"
+        ]
+      },
+      "platform_data.default_language": {
+        "type": "string"
+      },
+      "platform_data.made_for_kids": {
+        "type": "boolean"
+      },
+      "platform_data.embeddable": {
+        "type": "boolean"
+      },
+      "platform_data.license": {
+        "type": "string",
+        "values": [
+          "youtube",
+          "creativeCommon"
+        ]
+      },
+      "platform_data.public_stats_viewable": {
+        "type": "boolean"
+      },
+      "platform_data.publish_at": {
+        "type": "string",
+        "only": {
+          "visibility": [
+            "private",
+            null
+          ]
+        }
+      },
+      "platform_data.recording_date": {
+        "type": "string"
+      },
+      "platform_data.contains_synthetic_media": {
+        "type": "boolean"
+      },
+      "platform_data.notify_subscribers": {
+        "type": "boolean"
+      },
+      "platform_data.playlist_id": {
+        "type": "string"
+      },
+      "platform_data.cover_url": {
+        "type": "string"
+      }
+    }
+  }
+}

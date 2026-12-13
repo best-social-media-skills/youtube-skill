@@ -1,0 +1,23 @@
+{
+  "title": "Water your basil from below",
+  "text": "Why the leaves should stay dry, shown on two plants over ten days.",
+  "visibility": "public",
+  "queue_id": "default",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "YOUR_MEDIA_ID",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "youtube": {
+      "made_for_kids": false
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

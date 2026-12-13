@@ -1,0 +1,20 @@
+{
+  "name": "youtube-skill",
+  "interface": {
+    "displayName": "YouTube skill"
+  },
+  "plugins": [
+    {
+      "name": "youtube-skill",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

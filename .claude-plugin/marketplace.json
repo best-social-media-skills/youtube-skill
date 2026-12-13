@@ -1,0 +1,20 @@
+{
+  "name": "youtube-skill",
+  "owner": {
+    "name": "SocialAPI",
+    "url": "https://social-api.ai"
+  },
+  "metadata": {
+    "description": "Writes, checks offline, previews, publishes and schedules YouTube videos through SocialAPI.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "youtube-skill",
+      "source": "./",
+      "description": "Writes, checks offline, previews, publishes and schedules YouTube videos through SocialAPI.",
+      "category": "productivity",
+      "homepage": "https://github.com/best-social-media-skills/youtube-skill"
+    }
+  ]
+}

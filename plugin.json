@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "youtube-skill",
+  "version": "0.1.0",
+  "description": "Writes, checks offline, previews, publishes and schedules YouTube videos through SocialAPI.",
+  "author": {
+    "name": "SocialAPI",
+    "url": "https://social-api.ai"
+  },
+  "homepage": "https://github.com/best-social-media-skills/youtube-skill",
+  "repository": "https://github.com/best-social-media-skills/youtube-skill",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "video",
+    "youtube upload",
+    "social media",
+    "socialapi",
+    "publishing",
+    "scheduling"
+  ]
+}

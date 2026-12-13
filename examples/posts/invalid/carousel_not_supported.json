@@ -1,0 +1,22 @@
+{
+  "title": "Opening the new bakery, from keys to first loaf",
+  "text": "Six weeks of work in four minutes: the empty shop, the oven and the first customers.",
+  "visibility": "public",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/part-1.mp4",
+      "type": "video"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/part-2.mp4",
+      "type": "video"
+    }
+  ],
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

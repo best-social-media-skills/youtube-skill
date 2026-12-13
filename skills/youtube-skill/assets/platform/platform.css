@@ -1,0 +1,10 @@
+/* A plain, neutral look for the preview. It imitates no platform: system fonts, grays and one blue-gray accent. */
+:root {
+  --accent: #3f5a73;
+  --bg: #ffffff;
+  --ink: #20262c;
+  --muted: #66707a;
+  --line: #dde2e7;
+  --page: #eef1f4;
+}
+.post-head .logo { display: none; }

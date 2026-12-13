@@ -1,0 +1,26 @@
+{
+  "title": "How to repair a torn linen shirt",
+  "text": "A torn elbow, a needle and ten minutes: the repair we teach in the shop every Saturday.",
+  "visibility": "public",
+  "first_comment": "Which repair should we film next?",
+  "scheduled_at": "2030-04-02T09:00:00+02:00",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "YOUR_MEDIA_ID",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "youtube": {
+      "tags": "linen, mending, shirt repair",
+      "default_language": "en",
+      "made_for_kids": false
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

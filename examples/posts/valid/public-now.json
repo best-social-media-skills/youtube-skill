@@ -1,0 +1,29 @@
+{
+  "title": "We baked 400 rye loaves in one night",
+  "text": "The first night of our new rye sourdough: 400 loaves, two ovens and one broken mixer.\n\n00:00 Mixing the dough\n02:15 Shaping by hand\n05:40 Into the oven\n08:05 Opening the doors\n\nBaked by Ana and Tom at Mill & Stone.\n\n#sourdough #rye #bakery",
+  "visibility": "public",
+  "publish_now": true,
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "YOUR_MEDIA_ID",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "youtube": {
+      "category_id": "22",
+      "tags": [
+        "rye bread",
+        "sourdough",
+        "bakery"
+      ],
+      "made_for_kids": false
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

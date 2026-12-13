@@ -1,0 +1,12 @@
+{
+  "title": "Holiday opening hours",
+  "text": "The holiday hours of both shops, once the team confirms them.",
+  "visibility": "private",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "YOUR_MEDIA_ID",
+      "type": "video"
+    }
+  ]
+}

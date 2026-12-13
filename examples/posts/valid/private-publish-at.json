@@ -1,0 +1,24 @@
+{
+  "title": "Our spring collection, a full tour",
+  "text": "Every piece of the spring collection, shown on the rail and worn.",
+  "visibility": "private",
+  "publish_now": true,
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "YOUR_MEDIA_ID",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "youtube": {
+      "publish_at": "2030-04-02T09:00:00+02:00",
+      "made_for_kids": false
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

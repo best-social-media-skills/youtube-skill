@@ -1,0 +1,16 @@
+{
+  "text": "Six weeks of work in four minutes: the empty shop, the oven and the first customers.",
+  "visibility": "public",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "YOUR_MEDIA_ID",
+      "type": "video"
+    }
+  ],
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}
